@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kopi Kana - Aesthetic & Cozy Coffee Space in Tajurhalang</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Kopi Kana</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#location" class="nav-link">Lokasi</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title fade-in">Kopi Kana</h1>
+            <p class="hero-tagline fade-in-delay">Aesthetic & Cozy Coffee Space in Tajurhalang</p>
+            <div class="hero-buttons fade-in-delay-2">
+                <a href="#menu" class="btn btn-primary">Lihat Menu</a>
+                <a href="https://instagram.com/kopikana" target="_blank" class="btn btn-secondary">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                    </svg>
+                    Instagram
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About Kopi Kana</h2>
+                    <div class="title-underline"></div>
+                    <p class="about-description">
+                        Kopi Kana adalah coffee shop aesthetic dan cozy di Tajurhalang Bogor yang menghadirkan suasana nyaman untuk menikmati kopi, bekerja, atau berkumpul bersama teman.
+                    </p>
+                    <p class="about-description">
+                        Kami percaya bahwa secangkir kopi yang baik dapat menghadirkan momen istimewa dalam keseharian Anda. Dengan interior yang aesthetic dan suasana yang hangat, Kopi Kana menjadi tempat favorit untuk semua kalangan.
+                    </p>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.pexels.com/photos/2074130/pexels-photo-2074130.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Kopi Kana Interior">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2 class="section-title">Our Menu</h2>
+            <div class="title-underline"></div>
+            <p class="section-subtitle">Nikmati berbagai pilihan kopi dan makanan berkualitas</p>
+
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="all">Semua</button>
+                <button class="category-btn" data-category="coffee">☕ Coffee</button>
+                <button class="category-btn" data-category="tea">🍵 Tea</button>
+                <button class="category-btn" data-category="addon">➕ Add On</button>
+                <button class="category-btn" data-category="noncoffee">🥤 Non Coffee</button>
+                <button class="category-btn" data-category="float">🧊 Float</button>
+                <button class="category-btn" data-category="manualbrew">☕ Manual Brew</button>
+                <button class="category-btn" data-category="ricebowl">🍛 Rice Bowl</button>
+                <button class="category-btn" data-category="snack">🍟 Snack</button>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Coffee -->
+                <div class="menu-card" data-category="coffee">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/312418/pexels-photo-312418.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Espresso">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Espresso</h3>
+                        <p>Kopi espresso klasik</p>
+                        <span class="price">Rp 15.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="coffee">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1251175/pexels-photo-1251175.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Americano">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Americano</h3>
+                        <p>Espresso dengan air panas</p>
+                        <span class="price">Rp 15.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="coffee">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/302896/pexels-photo-302896.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Orange Americano">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Orange Americano</h3>
+                        <p>Americano dengan sentuhan jeruk</p>
+                        <span class="price">Rp 18.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="coffee">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/2396220/pexels-photo-2396220.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Gula Aren">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Gula Aren</h3>
+                        <p>Kopi dengan gula aren alami</p>
+                        <span class="price">Rp 17.000 / 18.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="coffee">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1440727/pexels-photo-1440727.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Cappuccino">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Cappuccino</h3>
+                        <p>Espresso dengan foam susu</p>
+                        <span class="price">Rp 17.000 / 18.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="coffee">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/302896/pexels-photo-302896.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Caramel Latte">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Caramel Latte</h3>
+                        <p>Latte dengan sirup karamel</p>
+                        <span class="price">Rp 20.000 / 18.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="coffee">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/2396220/pexels-photo-2396220.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Hazelnut Latte">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Hazelnut Latte</h3>
+                        <p>Latte dengan rasa hazelnut</p>
+                        <span class="price">Rp 20.000 / 18.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="coffee">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/302896/pexels-photo-302896.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Matcha Coffee Latte">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Matcha Coffee Latte</h3>
+                        <p>Latte campuran matcha dan kopi</p>
+                        <span class="price">Rp 20.000 / 18.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card full-menu hidden" data-category="coffee">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/2396220/pexels-photo-2396220.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Vanilla Latte">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Vanilla Latte</h3>
+                        <p>Latte dengan ekstrak vanila</p>
+                        <span class="price">Rp 20.000 / 18.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card full-menu hidden" data-category="coffee">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/302896/pexels-photo-302896.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Salted Caramel Latte">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Salted Caramel Latte</h3>
+                        <p>Latte karamel dengan garam laut</p>
+                        <span class="price">Rp 22.000 / 20.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card full-menu hidden" data-category="coffee">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/2396220/pexels-photo-2396220.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Pandan Coffee Latte">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Pandan Coffee Latte</h3>
+                        <p>Latte dengan aroma pandan</p>
+                        <span class="price">Rp 20.000 / 18.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card full-menu hidden" data-category="coffee">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1352278/pexels-photo-1352278.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Avogato">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Avogato (Coffee Ice Cream)</h3>
+                        <p>Es krim dengan espresso</p>
+                        <span class="price">Rp 20.000</span>
+                    </div>
+                </div>
+
+                <!-- Tea -->
+                <div class="menu-card full-menu hidden" data-category="tea">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1417945/pexels-photo-1417945.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Tea Original">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Tea Original</h3>
+                        <p>Teh hijau atau hitam murni</p>
+                        <span class="price">Rp 5.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card full-menu hidden" data-category="tea">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1417945/pexels-photo-1417945.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Milk Tea">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Milk Tea</h3>
+                        <p>Teh dengan susu</p>
+                        <span class="price">Rp 10.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card full-menu hidden" data-category="tea">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1417945/pexels-photo-1417945.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Chocolate Tea">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Chocolate Tea</h3>
+                        <p>Teh dengan cokelat</p>
+                        <span class="price">Rp 10.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card full-menu hidden" data-category="tea">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1417945/pexels-photo-1417945.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Matcha Tea">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Matcha Tea</h3>
+                        <p>Teh matcha premium</p>
+                        <span class="price">Rp 10.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card full-menu hidden" data-category="tea">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1417945/pexels-photo-1417945.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Macha Thai Tea">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Macha Thai Tea</h3>
+                        <p>Teh thai dengan matcha</p>
+                        <span class="price">Rp 12.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card full-menu hidden" data-category="tea">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1417945/pexels-photo-1417945.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Thai Tea">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Thai Tea</h3>
+                        <p>Teh thai klasik</p>
+                        <span class="price">Rp 12.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card full-menu hidden" data-category="tea">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1417945/pexels-photo-1417945.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Lemon Tea">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Lemon Tea</h3>
+                        <p>Teh dengan perasan lemon</p>
+                        <span class="price">Rp 10.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card full-menu hidden" data-category="tea">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1417945/pexels-photo-1417945.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Lychee Tea">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Lychee Tea</h3>
+                        <p>Teh dengan rasa leci</p>
+                        <span class="price">Rp 10.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card full-menu hidden" data-category="tea">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1417945/pexels-photo-1417945.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Caramel Tea">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Caramel Tea</h3>
+                        <p>Teh dengan sirup karamel</p>
+                        <span class="price">Rp 12.000</span>
+                    </div>
+                </div>
+
+                <!-- Add On -->
+                <div class="menu-card full-menu hidden" data-category="addon">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1352278/pexels-photo-1352278.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Float / Ice Cream">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Float / Ice Cream</h3>
+                        <p>Tambahan es krim atau float</p>
+                        <span class="price">+Rp 5.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card full-menu hidden" data-category="addon">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/312418/pexels-photo-312418.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Up Size Cup">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Up Size Cup</h3>
+                        <p>Naikkan ukuran gelas</p>
+                        <span class="price">+Rp 3.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card full-menu hidden" data-category="addon">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/3026808/pexels-photo-3026808.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Oatside">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Oatside</h3>
+                        <p>Tambahan oat</p>
+                        <span class="price">+Rp 5.000</span>
+                    </div>
+                </div>
+
+                <!-- Non Coffee -->
+                <div class="menu-card full-menu hidden" data-category="noncoffee">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1417945/pexels-photo-1417945.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Matcha Latte">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Matcha Latte</h3>
+                        <p>Latte matcha tanpa kopi</p>
+                        <span class="price">Rp 12.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card full-menu hidden" data-category="noncoffee">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1417945/pexels-photo-1417945.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Lemon Squash">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Lemon Squash</h3>
+                        <p>Minuman lemon segar</p>
+                        <span class="price">Rp 10.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card full-menu hidden" data-category="noncoffee">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1417945/pexels-photo-1417945.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Orange Squash">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Orange Squash</h3>
+                        <p>Minuman jeruk segar</p>
+                        <span class="price">Rp 10.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card full-menu hidden" data-category="noncoffee">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1417945/pexels-photo-1417945.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Strawberry Squash">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Strawberry Squash</h3>
+                        <p>Minuman stroberi segar</p>
+                        <span class="price">Rp 10.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card full-menu hidden" data-category="noncoffee">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1417945/pexels-photo-1417945.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Orange Mint Mojito">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Orange Mint Mojito</h3>
+                        <p>Mojito jeruk dengan mint</p>
+                        <span class="price">Rp 15.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card full-menu hidden" data-category="noncoffee">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1417945/pexels-photo-1417945.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Lemon Mint Mojito">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Lemon Mint Mojito</h3>
+                        <p>Mojito lemon dengan mint</p>
+                        <span class="price">Rp 15.000</span>
+                    </div>
+                </div>
+
+                <!-- Float -->
+                <div class="menu-card full-menu hidden" data-category="float">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1352278/pexels-photo-1352278.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Matcha Float">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Matcha Float</h3>
+                        <p>Float dengan matcha</p>
+                        <span class="price">Rp 17.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card full-menu hidden" data-category="float">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1352278/pexels-photo-1352278.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Coffee Float">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Coffee Float</h3>
+                        <p>Float dengan kopi</p>
+                        <span class="price">Rp 20.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card full-menu hidden" data-category="float">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1352278/pexels-photo-1352278.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Orange Float">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Orange Float</h3>
+                        <p>Float dengan jeruk</p>
+                        <span class="price">Rp 15.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card full-menu hidden" data-category="float">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1352278/pexels-photo-1352278.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Choco Float">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Choco Float</h3>
+                        <p>Float dengan cokelat</p>
+                        <span class="price">Rp 17.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card full-menu hidden" data-category="float">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/312418/pexels-photo-312418.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Syrup (Coffee)">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Syrup (Coffee)</h3>
+                        <p>Tambahan sirup untuk kopi</p>
+                        <span class="price">+Rp 5.000</span>
+                    </div>
+                </div>
+
+                <!-- Manual Brew -->
+                <div class="menu-card full-menu hidden" data-category="manualbrew">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/4350057/pexels-photo-4350057.jpeg?auto=compress&cs=tinysrgb&w=600" alt="V60">
+                    </div>
+                    <div class="menu-info">
+                        <h3>V60</h3>
+                        <p>Manual brew dengan V60</p>
+                        <span class="price">Rp 18.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card full-menu hidden" data-category="manualbrew">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/3879495/pexels-photo-3879495.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Vietnam Drip">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Vietnam Drip</h3>
+                        <p>Manual brew gaya Vietnam</p>
+                        <span class="price">Rp 20.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card full-menu hidden" data-category="manualbrew">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/312418/pexels-photo-312418.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Single Origin Bean">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Single Origin Bean</h3>
+                        <p>Tambahan biji kopi single origin</p>
+                        <span class="price">+Rp 5.000</span>
+                    </div>
+                </div>
+
+                <!-- Rice Bowl -->
+                <div class="menu-card full-menu hidden" data-category="ricebowl">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1624487/pexels-photo-1624487.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Rice Chicken Karage">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Rice Chicken Karage</h3>
+                        <p>Nasi dengan ayam karage<br>Saus: Original, Black Pepper, Gochujang</p>
+                        <span class="price">Rp 18.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card full-menu hidden" data-category="ricebowl">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1624487/pexels-photo-1624487.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Rice Chicken Wings">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Rice Chicken Wings</h3>
+                        <p>Nasi dengan sayap ayam<br>Saus: Original, Black Pepper, Gochujang</p>
+                        <span class="price">Rp 18.000</span>
+                    </div>
+                </div>
+
+                <!-- Snack -->
+                <div class="menu-card full-menu hidden" data-category="snack">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1583884/pexels-photo-1583884.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Kentang Goreng">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Kentang Goreng</h3>
+                        <p>Kentang goreng renyah</p>
+                        <span class="price">Rp 10.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card full-menu hidden" data-category="snack">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1583884/pexels-photo-1583884.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Singkong Goreng">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Singkong Goreng</h3>
+                        <p>Singkong goreng gurih</p>
+                        <span class="price">Rp 10.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card full-menu hidden" data-category="snack">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1583884/pexels-photo-1583884.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Sosis Goreng">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Sosis Goreng</h3>
+                        <p>Sosis goreng crispy</p>
+                        <span class="price">Rp 10.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card full-menu hidden" data-category="snack">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1893555/pexels-photo-1893555.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Donat Gula">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Donat Gula</h3>
+                        <p>Donat dengan gula</p>
+                        <span class="price">Rp 3.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card full-menu hidden" data-category="snack">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1583884/pexels-photo-1583884.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Chicken Karage">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Chicken Karage</h3>
+                        <p>Ayam karage crispy</p>
+                        <span class="price">Rp 15.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card full-menu hidden" data-category="snack">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1583884/pexels-photo-1583884.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Chicken Wings">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Chicken Wings</h3>
+                        <p>Sayap ayam goreng</p>
+                        <span class="price">Rp 15.000</span>
+                    </div>
+                </div>
+
+                <div class="menu-card full-menu hidden" data-category="snack">
+                    <div class="menu-image">
+                        <img src="https://images.pexels.com/photos/1583884/pexels-photo-1583884.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Mix Platter">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Mix Platter</h3>
+                        <p>Campuran berbagai snack</p>
+                        <span class="price">Rp 25.000</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-cta">
+                <button id="toggle-menu" class="btn btn-primary">Lihat Menu Lengkap</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">Gallery</h2>
+            <div class="title-underline"></div>
+            <p class="section-subtitle">Suasana aesthetic dan cozy di Kopi Kana</p>
+
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.pexels.com/photos/2074130/pexels-photo-2074130.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Interior Coffee Shop">
+                    <div class="gallery-overlay">
+                        <span>Interior</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.pexels.com/photos/1307698/pexels-photo-1307698.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Coffee Art">
+                    <div class="gallery-overlay">
+                        <span>Coffee Art</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.pexels.com/photos/2467287/pexels-photo-2467287.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Cozy Corner">
+                    <div class="gallery-overlay">
+                        <span>Cozy Corner</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.pexels.com/photos/1833769/pexels-photo-1833769.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Coffee Brewing">
+                    <div class="gallery-overlay">
+                        <span>Brewing Process</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.pexels.com/photos/2788792/pexels-photo-2788792.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Cafe Atmosphere">
+                    <div class="gallery-overlay">
+                        <span>Cafe Atmosphere</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.pexels.com/photos/851555/pexels-photo-851555.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Coffee Cup">
+                    <div class="gallery-overlay">
+                        <span>Fresh Coffee</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="location" class="location">
+        <div class="container">
+            <h2 class="section-title">Lokasi Kami</h2>
+            <div class="title-underline"></div>
+            <p class="section-subtitle">Kunjungi kami di Tajurhalang, Bogor</p>
+
+            <div class="location-content">
+                <div class="location-info">
+                    <div class="location-detail">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                        <div>
+                            <h3>Alamat</h3>
+                            <p>Depan Kantor Kecamatan Tajurhalang<br>Tajurhalang, Bogor, Jawa Barat<br>Indonesia</p>
+                        </div>
+                    </div>
+                    <div class="location-detail">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg>
+                        <div>
+                            <h3>Jam Buka</h3>
+                            <p>Senin - Minggu<br>08:00 - 22:00 WIB</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="location-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d8011.180539548696!2d106.75694533184885!3d-6.480935623482338!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69c3001f7ec7eb%3A0xa222f27cd82ced24!2sKopi%20Kana!5e0!3m2!1sid!2sid!4v1775037514922!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="instagram-section">
+        <div class="container">
+            <div class="instagram-content">
+                <h2>Follow Us on Instagram</h2>
+                <p>Lihat update terbaru dan promo menarik dari Kopi Kana</p>
+                <a href="https://instagram.com/kopikana" target="_blank" class="btn btn-instagram">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                    </svg>
+                    @kopikana
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>Kopi Kana</h3>
+                    <p>Aesthetic & Cozy Coffee Space di Tajurhalang, Bogor</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigasi</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#location">Lokasi</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Lokasi</h4>
+                    <p>Depan Kantor Kecamatan Tajurhalang<br>Tajurhalang, Bogor<br>Jawa Barat, Indonesia</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Jam Buka</h4>
+                    <p>Senin - Minggu<br>08:00 - 22:00 WIB</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Kopi Kana. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
